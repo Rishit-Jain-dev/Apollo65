@@ -2,7 +2,7 @@
 
 A custom keyboard with 68 keys, a volume dial and RGB backlighting.
 
-![Uploading d183432b-2f08-4821-9ae7-8da298b1cf1f.webp…]()
+<img width="1490" height="672" alt="d183432b-2f08-4821-9ae7-8da298b1cf1f" src="https://github.com/user-attachments/assets/340e785f-3a72-4586-82a2-4bbdc6f40ced" />
 
 
 This keyboard contains:
