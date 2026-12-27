@@ -2,6 +2,9 @@
 
 A custom keyboard with 68 keys, a volume dial and RGB backlighting.
 
+![Uploading d183432b-2f08-4821-9ae7-8da298b1cf1f.webp…]()
+
+
 This keyboard contains:
 * 68 total keys with 1 macro key included!
 * 1 clicky knob for volume control!
